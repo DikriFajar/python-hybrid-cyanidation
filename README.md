@@ -32,7 +32,7 @@ Calculated by summing the total captured product and the final tailing losses, r
 $$\text{BCHG} = \frac{\text{Harvested Gold Mass} + \text{Tailing Losses (Solid + Soluble)}}{\text{Total Dry Tonnes Milled}}$$
 
 ### 2. Cumulative Adsorption Recovery
-Measures the cumulative efficiency of the carbon in scrubbing the liquid phase from the beginning of the sirkuit down to tank *n*:
+Measures the cumulative efficiency of the carbon in scrubbing the liquid phase from the beginning of the circuit down to tank *n*:
 $$\text{Cumulative Adsorption Recovery}_n = \frac{\text{Theoretical Dissolved Au} - (\text{Au in Solution}_n \times \text{Liquid/Solid Ratio}_n)}{\text{Theoretical Dissolved Au}}$$
 
 ### 3. Overall Circuit Recovery (Multiplicative Kinetics)
@@ -53,6 +53,6 @@ $$\text{Overall Recovery}_n = \text{Gold Leach Recovery}_n \times \text{Cumulati
 ---
 
 ## How to Use the Excel Sheet Data Architecture
-* **Column Anchors:** Ensure that the Back-Calculated Head Grade (`$GV4`) remains absolute locked using dollar signs.
+* **Column Anchors:** Ensure that the Back-Calculated Head Grade remains absolute locked using dollar signs.
 * **Row Alignment:** When mapping data for any tank, verify that the `% Solids`, `Solution Assay`, and `Solid Tail` references match that specific tank's designated column exactly.
 * **Graphing:** Plot `Leach Recovery`, `Cumulative Adsorption Recovery`, and `Overall Recovery` on a single line chart to visualize the structural shift from CIL to CIP zones.
